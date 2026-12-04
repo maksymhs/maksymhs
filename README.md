@@ -44,11 +44,11 @@ Building the backend for Openbank's launch in Germany (Grupo Santander): Java an
 ### Latest from the radar
 
 <!-- radar:start -->
+- [Handling Irreducibility in JVM's C2 Compiler](https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/) · 4 Dec 2026
 - [Datasette 1.0a47 brings new table features](https://maksym.site/radar/2026-12-03-datasette-1-0a47-brings-new-table-features/) · 3 Dec 2026
 - [Google Antigravity's new tools for scientific data curation and citation verification](https://maksym.site/radar/2026-12-02-google-antigravity-new-tools-scientific-data-curation-citation/) · 2 Dec 2026
 - [Canva's AI strategy: new models and MCP](https://maksym.site/radar/2026-11-30-canva-ai-strategy-new-models-mcp/) · 30 Nov 2026
 - [Google's MaxText framework scales LLM context to 14M tokens](https://maksym.site/radar/2026-11-29-google-maxtext-framework-scales-llm-context-14m-tokens/) · 29 Nov 2026
-- [Azure AI Gateway now generally available](https://maksym.site/radar/2026-11-28-azure-ai-gateway-now-generally-available/) · 28 Nov 2026
 <!-- radar:end -->
 
 ### Contact
