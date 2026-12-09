@@ -44,11 +44,11 @@ Building the backend for Openbank's launch in Germany (Grupo Santander): Java an
 ### Latest from the radar
 
 <!-- radar:start -->
+- [PayPal's MCP Gateway handles 3.6M tool calls across 200 servers](https://maksym.site/radar/2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers/) · 9 Dec 2026
+- [OpenAI's Performance Factory speeds up ChatGPT](https://maksym.site/radar/2026-12-08-openai-performance-factory-speeds-up-chatgpt/) · 8 Dec 2026
 - [Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runt...](https://maksym.site/radar/2026-12-07-podcast-object-capabilities-ai-agents-preventing-credential/) · 7 Dec 2026
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://maksym.site/radar/2026-12-06-joint-statement-openai-anthropic-recent-advances-cryptography/) · 6 Dec 2026
 - [AI model pretraining loss trends and their implications](https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/) · 5 Dec 2026
-- [Handling Irreducibility in JVM's C2 Compiler](https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/) · 4 Dec 2026
-- [Datasette 1.0a47 brings new table features](https://maksym.site/radar/2026-12-03-datasette-1-0a47-brings-new-table-features/) · 3 Dec 2026
 <!-- radar:end -->
 
 ### Contact
