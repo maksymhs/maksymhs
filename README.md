@@ -44,11 +44,11 @@ Building the backend for Openbank's launch in Germany (Grupo Santander): Java an
 ### Latest from the radar
 
 <!-- radar:start -->
+- [Introducing GPT‑6.3 Astra](https://maksym.site/radar/2026-12-11-introducing-gpt-6-3-astra/) · 11 Dec 2026
 - [Databox's Genie gains long-term memory with Amazon Bedrock](https://maksym.site/radar/2026-12-10-databox-genie-gains-long-term-memory-amazon-bedrock/) · 10 Dec 2026
 - [PayPal's MCP Gateway handles 3.6M tool calls across 200 servers](https://maksym.site/radar/2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers/) · 9 Dec 2026
 - [OpenAI's Performance Factory speeds up ChatGPT](https://maksym.site/radar/2026-12-08-openai-performance-factory-speeds-up-chatgpt/) · 8 Dec 2026
 - [Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runt...](https://maksym.site/radar/2026-12-07-podcast-object-capabilities-ai-agents-preventing-credential/) · 7 Dec 2026
-- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://maksym.site/radar/2026-12-06-joint-statement-openai-anthropic-recent-advances-cryptography/) · 6 Dec 2026
 <!-- radar:end -->
 
 ### Contact
