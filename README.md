@@ -44,11 +44,11 @@ Building the backend for Openbank's launch in Germany (Grupo Santander): Java an
 ### Latest from the radar
 
 <!-- radar:start -->
+- [Google's Earth AI fights disease outbreaks with new models](https://maksym.site/radar/2026-12-17-google-earth-ai-fights-disease-outbreaks-new-models/) · 17 Dec 2026
 - [The limits of AI decision-making in the next economy](https://maksym.site/radar/2026-12-16-limits-ai-decision-making-next-economy/) · 16 Dec 2026
 - [IBM's Programmatic Inference boosts model accuracy](https://maksym.site/radar/2026-12-14-ibm-programmatic-inference-boosts-model-accuracy/) · 14 Dec 2026
 - [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://maksym.site/radar/2026-12-13-openai-says-gpt-6-3-astra-now-natively-understands-video-audio/) · 13 Dec 2026
 - [Quarkus 4.0 raises the bar with Java 21 and new networking layer](https://maksym.site/radar/2026-12-12-quarkus-4-0-raises-bar-java-21-new-networking-layer/) · 12 Dec 2026
-- [Introducing GPT‑6.3 Astra](https://maksym.site/radar/2026-12-11-introducing-gpt-6-3-astra/) · 11 Dec 2026
 <!-- radar:end -->
 
 ### Contact
