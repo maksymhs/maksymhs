@@ -44,11 +44,11 @@ Building the backend for Openbank's launch in Germany (Grupo Santander): Java an
 ### Latest from the radar
 
 <!-- radar:start -->
+- [GitHub's Copilot Fusion cuts agentic coding costs](https://maksym.site/radar/2026-12-21-github-copilot-fusion-cuts-agentic-coding-costs/) · 21 Dec 2026
 - [Qodo speeds up code reviews with GPT-6](https://maksym.site/radar/2026-12-20-qodo-speeds-up-code-reviews-gpt-6/) · 20 Dec 2026
 - [Arabic ASR with NVIDIA Nemotron 3.5: Why Prompt Language Matters](https://maksym.site/radar/2026-12-19-arabic-asr-nvidia-nemotron-3-5-why-prompt-language-matters/) · 19 Dec 2026
 - [PerfectTed is making AI everyone’s advantage](https://maksym.site/radar/2026-12-18-perfectted-making-ai-everyone-advantage/) · 18 Dec 2026
 - [Google's Earth AI fights disease outbreaks with new models](https://maksym.site/radar/2026-12-17-google-earth-ai-fights-disease-outbreaks-new-models/) · 17 Dec 2026
-- [The limits of AI decision-making in the next economy](https://maksym.site/radar/2026-12-16-limits-ai-decision-making-next-economy/) · 16 Dec 2026
 <!-- radar:end -->
 
 ### Contact
