@@ -44,11 +44,11 @@ Building the backend for Openbank's launch in Germany (Grupo Santander): Java an
 ### Latest from the radar
 
 <!-- radar:start -->
+- [AI and Lean theorem prover verify critical code](https://maksym.site/radar/2026-12-28-ai-lean-theorem-prover-verify-critical-code/) · 28 Dec 2026
 - [Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization](https://maksym.site/radar/2026-12-27-cloudflare-infire-rust-inference-engine-designed-more-efficient/) · 27 Dec 2026
 - [Cloudflare Radar 2026: Bots Dominate, Claude Leads AI Agents, and PQ-TLS Adoption Soars](https://maksym.site/radar/2026-12-26-cloudflare-radar-2026-bots-dominate-claude-leads-ai-agents-pq/) · 26 Dec 2026
 - [OpenFrogNano-4B: 4B coding agent beats Qwen3.5-4 on benchmarks](https://maksym.site/radar/2026-12-25-openfrognano-4b-4b-coding-agent-beats-qwen3-5-4-benchmarks/) · 25 Dec 2026
 - [\[AINews\] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines](https://maksym.site/radar/2026-12-24-ainews-agent-oversight-openai-eim-1-anthropic-thinking-machines/) · 24 Dec 2026
-- [OpenAI's GPT-6.3 Astra boosts financial reasoning in ChatGPT](https://maksym.site/radar/2026-12-23-openai-gpt-6-3-astra-boosts-financial-reasoning-chatgpt/) · 23 Dec 2026
 <!-- radar:end -->
 
 ### Contact
